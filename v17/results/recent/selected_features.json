@@ -1,0 +1,15 @@
+{
+ "features": [
+  "ATR_pct",
+  "us_gspc_ret1",
+  "hi52",
+  "xr_gap"
+ ],
+ "n_stage1": 166,
+ "n_selected": 4,
+ "t_min": 2.0,
+ "repeats": 5,
+ "cluster_rho": 0.7,
+ "n_single": 2,
+ "n_cluster_reps": 2
+}

@@ -56,6 +56,7 @@ score = w_T × (pbar − 0.5) + (p_e − 當天平均)   （v11：T2、T3）
 | `v7/` | live 研究；留著每天要用的夜盤下載 `fetch/fetch_night_session.py` |
 | `v8/` | 大盤觀點診斷、架構比較；留著每天要用的 `hedge_beta.py`、`monitor_market.py` |
 | `v10/` | Qlib Alpha158（沒採用），但 `v11/research` 會 import `v10/research`（W0 的 `custom_v11.bat` 用到），所以留在原位 |
+| `v17/` | 從零開始的實驗版：Random Forest + permutation test 選 feature、stacking；每天上傳 `v17/daily_v17.bat`（預設 LGB_DEEP，`g` = ext G）→ `v17/out/submission_v17_deep_MMDD.csv`。模型、feature 表、0/1 策略見 `v17/V17_模型_feature_策略.md` |
 | `race ver/race_live/` | race 版每天的程式、`out/`、`results/`（每天重訓的 walk-forward） |
 | `race ver/race_std/` | 四套系統合併的驗證標準 RACE-STD v1：feature、learner、爬蟲的程式（race_live 直接 import）、`results/`、`part2/` |
 | `leaderboard/` | 每天記錄排行榜的方式（截圖沒有上傳） |
