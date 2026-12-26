@@ -1,0 +1,12 @@
+# 只收程式、說明和特徵名單；競賽資料、特徵表、模型、結果和下載的外部資料都不上傳
+*
+!*/
+!*.py
+!/README.md
+!/.gitignore
+!/transformer/final_feature_lists.json
+!/race ver/race_std/cache/features.json
+!/v17/results/ext/selected_features.json
+!/v17/results/ext/stage1_selected.json
+!/v22/sets.json
+!/v23/ext_ids.csv

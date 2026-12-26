@@ -1,0 +1,14 @@
+{
+ "s8k": [
+  "basis",
+  "basis_rel",
+  "inst_part",
+  "ep",
+  "dy",
+  "sim",
+  "sim_us",
+  "sim_tw",
+  "cl_side",
+  "cl_left"
+ ]
+}
